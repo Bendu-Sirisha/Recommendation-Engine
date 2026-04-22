@@ -1,0 +1,17 @@
+create database recommendation;
+use recommendation;
+
+create table users(username varchar(240)primary key,
+password varchar(240),
+contact_no varchar(13),
+email_id varchar(55),
+address varchar(70));
+
+create table additems(item_name varchar(50),
+item_type varchar(50),
+description varchar(500),
+image varchar(50),
+recommend_count int);
+
+
+
